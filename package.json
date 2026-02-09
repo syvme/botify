@@ -9,7 +9,7 @@
   },
   "dependencies": {
     "@vercel/edge-config": "^1.4.3",
-    "@vercel/functions": "^3.3.4",
+    "@vercel/functions": "^3.3.6",
     "discord-interactions": "^4.4.0",
     "form-data": "^4.0.5",
     "next": "16.1.1",
