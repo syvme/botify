@@ -2,13 +2,12 @@ import { get } from '@vercel/edge-config'
 import { verifyKey } from 'discord-interactions'
 import FormData from 'form-data'
 import { after } from 'next/server'
-import * as heartrate from './commands/heartrate'
 import * as marry from './commands/marry'
 import * as promotion from './commands/promotion'
 import * as scoreboard from './commands/scoreboard'
 import * as shito from './commands/shito'
 
-const commands = [heartrate, marry, promotion, scoreboard, shito]
+const commands = [marry, promotion, scoreboard, shito]
 
 export const POST = async (req: Request) => {
   const signature = req.headers.get('x-signature-ed25519')
@@ -55,7 +54,7 @@ export const POST = async (req: Request) => {
   const response = await (commands as any)
     .filter(
       (command: any) =>
-        (i.type === 3 ? i.data.custom_id.split('-')[0] : i.type === 5 ? i.message.interaction.name : i.data.name) === command.data.name
+        (i.type === 3 ? i.data.custom_id.split('-')[0] : i.type === 5 ? i.message.interaction.name : i.data.name) === command.data.name,
     )[0]
     [i.type === 3 ? 'button' : i.type === 4 ? 'autocomplete' : i.type === 5 ? 'modal' : 'command'](i)
 
