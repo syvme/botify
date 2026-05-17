@@ -9,20 +9,20 @@
   },
   "dependencies": {
     "@vercel/edge-config": "^1.4.3",
-    "@vercel/functions": "^3.5.0",
+    "@vercel/functions": "^3.6.0",
     "discord-interactions": "^4.4.0",
     "form-data": "^4.0.5",
-    "next": "16.2.4",
-    "react": "^19.2.5",
-    "react-dom": "^19.2.5",
+    "next": "16.2.6",
+    "react": "^19.2.6",
+    "react-dom": "^19.2.6",
     "sharp": "^0.34.5"
   },
   "devDependencies": {
-    "@types/node": "^25.6.0",
+    "@types/node": "^25.8.0",
     "@types/react": "^19.2.14",
     "@types/react-dom": "^19.2.3",
-    "eslint": "^10.3.0",
-    "eslint-config-next": "16.2.4",
+    "eslint": "^10.4.0",
+    "eslint-config-next": "16.2.6",
     "typescript": "^6.0.3"
   }
 }
