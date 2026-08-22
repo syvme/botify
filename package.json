@@ -11,11 +11,11 @@
     "@vercel/edge-config": "^1.4.3",
     "@vercel/functions": "^3.6.0",
     "discord-interactions": "^4.4.0",
-    "form-data": "^4.0.5",
-    "next": "16.2.6",
+    "form-data": "^4.0.6",
+    "next": "16.2.11",
     "react": "^19.2.6",
     "react-dom": "^19.2.6",
-    "sharp": "^0.34.5"
+    "sharp": "^0.35.0"
   },
   "devDependencies": {
     "@types/node": "^25.8.0",
