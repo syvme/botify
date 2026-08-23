@@ -11,14 +11,14 @@ export const data = {
       max_length: 64,
     },
   ],
-  integration_types: [0, 1],
+  integration_types: [1],
   contexts: [0, 1, 2],
 }
 
 export const command = async (i: any) => {
   const code = i.data.options[0].value.replace(/(https?:\/\/)?(discord\.com\/billing\/promotions\/|promos\.discord\.gg\/)([\w\d]+)/g, '$3')
 
-  if (!/^[a-zA-Z0-9]+$/.test(code)) return { type: 4, data: { content: 'Provided code is invalid.' } }
+  if (!/^[a-zA-Z0-9]+$/.test(code)) return { type: 4, data: { content: 'provided code is invalid' } }
 
   return await fetch(`https://discord.com/api/v10/entitlements/gift-codes/${code}`).then(async (response) => {
     const body = await response.json()

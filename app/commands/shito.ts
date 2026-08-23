@@ -9,11 +9,11 @@ export const data = {
     {
       type: 6,
       name: 'shitee',
-      description: 'the other end of the shit exchange',
+      description: 'the shit receiver',
       required: true,
     },
   ],
-  integration_types: [0, 1],
+  integration_types: [1],
   contexts: [0, 1, 2],
 }
 

@@ -2,17 +2,17 @@ import { waitUntil } from '@vercel/functions'
 
 export const data = {
   name: 'scoreboard',
-  description: 'Scoreboard! Scoreboard! Aww what happened to your friend?',
+  description: 'scoreboard! scoreboard! aww what happened to your friend?',
   options: [
     {
       type: 1,
       name: 'add',
-      description: "Increase a veteran's score by 1",
+      description: "increase a veteran's score by 1",
       options: [
         {
           type: 6,
           name: 'veteran',
-          description: 'Select the veteran you want their score increased',
+          description: 'select the veteran you want their score increased',
           required: true,
         },
       ],
@@ -20,12 +20,12 @@ export const data = {
     {
       type: 1,
       name: 'subtract',
-      description: "Decrease a veteran's score by 1",
+      description: "decrease a veteran's score by 1",
       options: [
         {
           type: 6,
           name: 'veteran',
-          description: 'Select the veteran you want their score reduced',
+          description: 'select the veteran you want their score reduced',
           required: true,
         },
       ],
@@ -33,10 +33,10 @@ export const data = {
     {
       type: 1,
       name: 'view',
-      description: 'See the scoreboard',
+      description: 'see the scoreboard',
     },
   ],
-  integration_types: [0, 1],
+  integration_types: [1],
   contexts: [0, 1, 2],
 }
 
@@ -80,8 +80,8 @@ export const command = async (i: any) => {
           scores[veteran.id] < 1
             ? `${veteran.username} was removed from the scoreboard.`
             : scores[veteran.id] > 100
-            ? `${veteran.username} has the maximum score.`
-            : `${veteran.username} is now at ${scores[veteran.id]}.`,
+              ? `${veteran.username} has the maximum score.`
+              : `${veteran.username} is now at ${scores[veteran.id]}.`,
       },
     }
   }

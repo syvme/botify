@@ -13,7 +13,7 @@ export const data = {
       required: true,
     },
   ],
-  integration_types: [0, 1],
+  integration_types: [1],
   contexts: [0, 1, 2],
 }
 
@@ -21,7 +21,7 @@ export const command = async (i: any) => {
   let groom = i.user || i.member.user
   let bride = i.data.resolved.users[i.data.options[0].value]
 
-  if (groom.id === bride.id) return { type: 4, data: { content: "You can't marry yourself, Narcissist.", flags: 64 } }
+  if (groom.id === bride.id) return { type: 4, data: { content: "you can't marry yourself bruh", flags: 64 } }
   if (bride.id === process.env.MASTER_ID) {
     const tempGroom = groom
     groom = bride
