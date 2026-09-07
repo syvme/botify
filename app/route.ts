@@ -1,4 +1,4 @@
-import { get } from '@vercel/edge-config'
+import { get } from '@vercel/global-config'
 import { verifyKey } from 'discord-interactions'
 import FormData from 'form-data'
 import { after } from 'next/server'

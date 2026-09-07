@@ -8,21 +8,21 @@
     "start": "next start"
   },
   "dependencies": {
-    "@vercel/edge-config": "^1.5.1",
     "@vercel/functions": "^3.9.5",
+    "@vercel/global-config": "^1.5.1",
     "discord-interactions": "^4.4.0",
     "form-data": "^4.0.6",
-    "next": "16.3.2",
+    "next": "16.3.4",
     "react": "^19.2.8",
     "react-dom": "^19.2.8",
-    "sharp": "^0.35.3"
+    "sharp": "^0.35.4"
   },
   "devDependencies": {
-    "@types/node": "^26.2.0",
+    "@types/node": "^26.4.1",
     "@types/react": "^19.2.18",
-    "@types/react-dom": "^19.2.4",
-    "eslint": "^10.9.0",
-    "eslint-config-next": "16.3.2",
+    "@types/react-dom": "^19.2.7",
+    "eslint": "^10.10.0",
+    "eslint-config-next": "16.3.4",
     "typescript": "^7.0.2"
   }
 }
